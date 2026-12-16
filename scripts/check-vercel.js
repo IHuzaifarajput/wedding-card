@@ -7,7 +7,7 @@ https
     res.on("data", (chunk) => (data += chunk));
     res.on("end", () => {
       console.log("Data length:", data.length);
-      console.log("Includes HUZIAFA:", data.includes("HUZIAFA"));
+      console.log("Includes HUZAIFA:", data.includes("HUZAIFA"));
       console.log("Includes 404:", data.includes("404"));
       if (data.length < 500) {
         console.log("Response text:", data);

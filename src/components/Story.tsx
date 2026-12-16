@@ -86,7 +86,7 @@ export default function Story() {
                 transition={{ type: "spring", stiffness: 300 }}
                 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#EEE2CF] inline-block font-normal cursor-default tracking-wide"
               >
-                Huziafa <span className="font-script text-3xl sm:text-4xl md:text-5xl text-[#D7B87B] px-1 font-normal">with</span> {eventConfig.couple.bride}
+                Huzaifa <span className="font-script text-3xl sm:text-4xl md:text-5xl text-[#D7B87B] px-1 font-normal">with</span> {eventConfig.couple.bride}
               </motion.span>
             </div>
 

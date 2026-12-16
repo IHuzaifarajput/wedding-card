@@ -6,7 +6,7 @@ http.get("http://localhost:3000", (res) => {
   res.on("data", (chunk) => (data += chunk));
   res.on("end", () => {
     console.log("HTML response size:", data.length);
-    console.log("Includes HUZIAFA:", data.includes("HUZIAFA"));
+    console.log("Includes HUZAIFA:", data.includes("HUZAIFA"));
     console.log("Includes KASHAF:", data.includes("KASHAF"));
     console.log("Includes Valima Celebration:", data.includes("Valima Celebration"));
     console.log("Includes wa.me link:", data.includes("wa.me"));

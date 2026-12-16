@@ -50,7 +50,7 @@ export interface EventConfig {
 
 export const eventConfig: EventConfig = {
   couple: {
-    groom: "HUZIAFA",
+    groom: "HUZAIFA",
     bride: "Daughter of Kamran Ahmed",
     tagline: "Two hearts. One promise. A beautiful beginning.",
     storySubtitle: "Two lives, two families, and one beautiful new beginning.",
@@ -81,26 +81,26 @@ export const eventConfig: EventConfig = {
   whatsapp: {
     phoneNumber: "923278282965",
     confirmationMessage:
-      "Assalam-o-Alaikum! Thank you for inviting me to Huziafa’s Valima (with Daughter of Kamran Ahmed). I’m happy to confirm that I’ll be joining you on 28 December 2026. ❤️",
+      "Assalam-o-Alaikum! Thank you for inviting me to Huzaifa’s Valima (with Daughter of Kamran Ahmed). I’m happy to confirm that I’ll be joining you on 28 December 2026. ❤️",
   },
   contacts: [
     {
-      role: "Huziafa’s Family",
+      role: "Huzaifa’s Family",
       phoneDisplay: "+92 327 8282965",
       phoneRaw: "+923278282965",
     },
     {
-      role: "Huziafa’s Family",
+      role: "Huzaifa’s Family",
       phoneDisplay: "+92 335 3392927",
       phoneRaw: "+923353392927",
     },
     {
-      role: "Huziafa’s Family",
+      role: "Huzaifa’s Family",
       phoneDisplay: "+92 336 4367059",
       phoneRaw: "+923364367059",
     },
     {
-      role: "Huziafa’s Family",
+      role: "Huzaifa’s Family",
       phoneDisplay: "+92 311 5772711",
       phoneRaw: "+923115772711",
     },
@@ -110,9 +110,9 @@ export const eventConfig: EventConfig = {
     src: "/mahi-ta-mera.m4a",
   },
   meta: {
-    title: "Huziafa & Daughter of Kamran Ahmed | Valima Celebration",
+    title: "Huzaifa & Daughter of Kamran Ahmed | Valima Celebration",
     description:
-      "You are warmly invited to the Valima celebration of Huziafa with Daughter of Kamran Ahmed on 28 December 2026 at Grand Hayat Luxury Banquet, Karachi.",
+      "You are warmly invited to the Valima celebration of Huzaifa with Daughter of Kamran Ahmed on 28 December 2026 at Grand Hayat Luxury Banquet, Karachi.",
     ogImage: "/og-image.jpg",
   },
 };

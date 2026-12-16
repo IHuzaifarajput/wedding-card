@@ -19,7 +19,7 @@ const CHROME_PATH = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
   console.log("Contact section text:");
   console.log(contactText);
   console.log("Has Kashaf's Family?", contactText.includes("Kashaf’s Family") || contactText.includes("Kashaf's Family"));
-  console.log("Has Huziafa's Family?", contactText.includes("Huziafa’s Family") || contactText.includes("Huziafa's Family"));
+  console.log("Has Huzaifa's Family?", contactText.includes("Huzaifa’s Family") || contactText.includes("Huzaifa's Family"));
 
   await page.screenshot({ path: "scripts/screenshots/contact-updated.png" });
   await browser.close();

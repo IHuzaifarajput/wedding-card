@@ -49,7 +49,7 @@ export default function Contact() {
 
           {/* Heading */}
           <h3 className="font-serif text-xl sm:text-2xl text-[#4E0F1D] font-medium mb-5">
-            Huziafa’s Family
+            Huzaifa’s Family
           </h3>
 
           {/* List of Numbers (no person names, just numbers) */}
